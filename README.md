@@ -6,17 +6,20 @@
 
 **A subscription Bible study platform for iOS, Android and the web.<br>Designed, built, tested and shipped to both app stores by one developer.**
 
-<a href="https://apps.apple.com/us/app/grow365/id6849816785"><img src="images/app-store-badge.svg" alt="Download on the App Store" height="46"></a>
+<a href="https://apps.apple.com/us/app/grow365/id6849816785"><img src="images/app-store-badge.svg" alt="Download on the App Store" height="46" align="middle"></a>
 &nbsp;
-<a href="https://play.google.com/store/apps/details?id=net.grow365.app"><img src="images/google-play-badge.png" alt="Get it on Google Play" height="68"></a>
+<a href="https://play.google.com/store/apps/details?id=net.grow365.app"><img src="images/google-play-badge.png" alt="Get it on Google Play" height="68" align="middle"></a>
 
 [Live website](https://www.grow365.net) · [Try a sample study](https://www.grow365.net/sample-study) · [Account portal](https://account.grow365.net) · [Contact me](#contact)
+
+**Source code:** [grow365-main](https://github.com/nadunchandrabahu/grow365-main) (private)<br>
+The link shows a 404 page without access. Potential employers and code reviewers can [ask me for access](#contact).
 
 </div>
 
 ![Five app screens: the daily study, the study reader, streaks, a live group and prayer requests](images/app-overview.png)
 
-> **About this repository.** Grow365 is a live commercial product, so its source code is private. This document covers the architecture, the decisions and the evidence behind them. Some implementation details are left out on purpose.
+> **About this repository.** Grow365 is a live commercial product, so its source code is in a [private repository](https://github.com/nadunchandrabahu/grow365-main). I grant access only to potential employers and code reviewers who [ask for it](#contact). This document covers the architecture, the decisions and the evidence behind them. Some implementation details are left out on purpose.
 
 ## At a glance
 
